@@ -1,0 +1,105 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# ==========================
+# Virtual Environments
+# ==========================
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# ==========================
+# Jupyter & Notebooks
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Data Files
+# ==========================
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+*.parquet
+*.zip
+*.rar
+
+# ==========================
+# Artifacts & Models
+# ==========================
+artifacts/models/regression_model.pkl
+artifacts/models/*.pkl
+!artifacts/models/classification_model.pkl
+!artifacts/models/crop_recommendation.pkl
+!artifacts/models/crop_yield.pkl
+
+# Save only the three small models above
+
+# ==========================
+# Transformers / Encoders / Scalers
+# ==========================
+artifacts/transformers/**/*.npy
+artifacts/transformers/**/*.pkl
+!artifacts/transformers/regression/Crop_encoder.npy
+!artifacts/transformers/regression/Dist Name_encoder.npy
+!artifacts/transformers/regression/State Name_encoder.npy
+!artifacts/transformers/regression/Yield_kg_per_ha_scaler.pkl
+
+# ==========================
+# Processed Data / Outputs
+# ==========================
+artifacts/processed/
+artifacts/plots/
+logs/
+output/
+runs/
+notebook/data/
+data/
+datasets/
+
+# ==========================
+# IDE / OS Files
+# ==========================
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+Thumbs.db
+
+# ==========================
+# Temporary / Cache Files
+# ==========================
+*.bak
+*.tmp
+.cache/
+*.npy
+*.npz
+
+# ==========================
+# Streamlit / Gradio / HuggingFace
+# ==========================
+.streamlit/
+gradio_cache/
+hf_cache/
+
+# ==========================
+# Environment Files (optional)
+# ==========================
+.env
+.env.*
+
+*.pkl
+artifacts/

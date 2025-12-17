@@ -1,0 +1,16 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+
+# ML Models
+xgboost
+
+# Visualization
+matplotlib
+seaborn
+
+# Jupyter support
+jupyter
+notebook
